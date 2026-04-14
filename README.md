@@ -32,7 +32,7 @@ This project focuses on detecting malicious network traffic using Machine Learni
 ---
 
 network-attack-detection/
-│── src/ (or main files)
+│── src/ 
 │── dataset/ 
 │── html/
 │── css/
